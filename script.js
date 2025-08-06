@@ -1,4 +1,4 @@
-let API_KEY = '6f7f3a8cef25faa2a44616c67611c4ed';
+let API_KEY = '';// add your API key here  
 
 
 const cityInput = document.querySelector('#cityInput');
